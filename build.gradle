@@ -38,6 +38,12 @@ dependencies {
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 }
 
+tasks.jar {
+    manifest {
+        attributes["main-Class"] = "com.meuprojeto.gametracker.GameTrackerApplication"
+    }
+}
+
 tasks.named('test') {
     useJUnitPlatform()
 }
